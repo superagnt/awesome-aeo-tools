@@ -4,13 +4,13 @@
       "name": "supereo",
       "url": "https://supereo.app",
       "ours": true,
-      "checked": "2026-11-20",
+      "checked": "2026-11-23",
       "domains": ["github.com/superagnt"],
       "sources": ["https://supereo.app/", "https://supereo.app/install", "https://github.com/superagnt/supereo-audit"],
       "mcp": { "has": true, "url": "https://supereo.app/install", "quote": "It's the supereo MCP server at https://mcp.supereo.app/mcp" },
       "api": { "has": false },
       "cli": { "has": true, "url": "https://github.com/superagnt/supereo-audit", "quote": "npx -y github:superagnt/supereo-audit acme.com", "note": "AI crawler checks" },
-      "entry": { "plan": "Autopilot", "price": 149, "currency": "USD", "billed": "monthly", "url": "https://supereo.app/", "quote": "AUTOPILOT ANY SITE supereo plans every change, writes it and proves it. On the sites it ships to, it ships it too. $149 /MO PER BRAND" },
+      "entry": { "plan": "Autopilot", "price": 147, "currency": "USD", "billed": "monthly", "url": "https://supereo.app/", "quote": "AUTOPILOT ANY SITE supereo plans every change, writes it and proves it. On the sites it can publish to, it makes it live too. $147 /MO PER BRAND" },
       "engines": { "names": ["ChatGPT", "Google AI Overviews", "Google AI Mode", "Gemini", "Perplexity", "Claude"], "url": "https://supereo.app/", "quote": "ChatGPT and Gemini: the consumer apps. Google AI Mode and AI Overviews: live results. Perplexity and Claude: the API, labeled on every number." }
     },
     {

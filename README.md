@@ -24,11 +24,11 @@ supereo first, since superagnt makes it. Then the tools with an MCP server, then
 ## The tools
 
 <!-- tools:start: written by build.mjs from data.json, edit data.json instead -->
-36 tools, each read from its own pages on 2026-11-20.
+36 tools, each read from its own pages from 2026-11-20 to 2026-11-23.
 
 | Tool | MCP server | API | CLI | Entry plan | AI engines | Checked |
 |---|---|---|---|---|---|---|
-| [supereo](https://supereo.app) | [Yes](https://supereo.app/install) | No | [Yes](https://github.com/superagnt/supereo-audit), AI crawler checks | [$149/mo (Autopilot)](https://supereo.app/) | [ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude](https://supereo.app/) | 2026-11-20 |
+| [supereo](https://supereo.app) | [Yes](https://supereo.app/install) | No | [Yes](https://github.com/superagnt/supereo-audit), AI crawler checks | [$147/mo (Autopilot)](https://supereo.app/) | [ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude](https://supereo.app/) | 2026-11-23 |
 | [Ahrefs Brand Radar](https://ahrefs.com/brand-radar) | [Yes](https://help.ahrefs.com/articles/11064852-about-brand-radar), Lite and up | [Yes](https://docs.ahrefs.com/en/api/docs/introduction), Lite and up | No | [$50/mo (Basic)](https://ahrefs.com/pricing), custom prompts on 1 platform | [ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude, Microsoft Copilot](https://ahrefs.com/brand-radar), Claude on custom prompts only | 2026-11-20 |
 | [AirOps](https://www.airops.com) | [Yes](https://docs.airops.com/mcp-server/mcp/mcp-server), paid plans | [Yes](https://docs.airops.com/api-reference/using-the-api/api) | No | [No public price (Solo)](https://www.airops.com/pricing) | [ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude, Microsoft Copilot, Grok, Muse Spark](https://docs.airops.com/your-workspace/settings/billing), ChatGPT only on Solo | 2026-11-20 |
 | [AthenaHQ](https://athenahq.ai) | [Yes](https://docs.athenahq.ai/api-reference/mcp) | [Yes](https://athenahq.ai/plans), add-on on Starter | No | [$295/mo (Starter)](https://athenahq.ai/plans), free plan too | [ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude, Microsoft Copilot, Grok, DeepSeek, Meta AI, Mistral](https://athenahq.ai/plans), more on request | 2026-11-20 |
